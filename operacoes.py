@@ -324,6 +324,7 @@ def cadastrar_dependencias(lista_ativos):
             print()
             print("Essa dependência já existe e não pode ser sobrescrita.")
             print("Exclua a dependência anterior para cadastrar outro fator.")
+            aguardar_retorno_menu()
             return
 
     fator_digitado = pedir_fator_dependencia()
@@ -337,6 +338,7 @@ def cadastrar_dependencias(lista_ativos):
         print()
         print(f"{VERMELHO}->{NORMAL} Não foi possível cadastrar a dependência.")
         print("O fator informado faria a soma das dependências chegar a 1 ou mais; ela precisa ser menor que 1.")
+        aguardar_retorno_menu()
         return
 
     ativo_recebe_risco.adicionar_dependencia(ativo_transmite_risco.id, fator_digitado)
